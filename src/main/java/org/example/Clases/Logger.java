@@ -21,13 +21,13 @@ public class Logger {
 
     public void log(String message) {
         logs.add(message);
-        System.out.println("[Logger]" + message);
+        System.out.println("[Logger] " + message + "\n");
     }
 
     public void showLogs() {
         System.out.println("=== LOGS TOTALES ===");
         for (String log : logs) {
-            System.out.println("[Logger]" + log);
+            System.out.println("[Logger] " + log);
         }
     }
 }
